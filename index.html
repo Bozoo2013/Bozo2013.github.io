@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>جدول الحصص</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📚 جدول الحصص</h1>
+
+  <table id="timetable">
+    <tr>
+      <th>اليوم</th>
+      <th>المادة</th>
+      <th>الوقت</th>
+    </tr>
+    <tr>
+      <td>الأحد</td>
+      <td>رياضيات</td>
+      <td>8:00 - 9:00</td>
+    </tr>
+  </table>
+
+  <br>
+  <input type="text" id="day" placeholder="اليوم">
+  <input type="text" id="subject" placeholder="المادة">
+  <input type="text" id="time" placeholder="الوقت">
+  <button onclick="addClass()">➕ إضافة حصة</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
